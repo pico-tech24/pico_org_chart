@@ -1,0 +1,85 @@
+{
+ "actions": [],
+ "allow_events_in_timeline": 1,
+ "creation": "2025-11-03 20:55:15.663121",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "company",
+  "column_break_dsna",
+  "employee",
+  "column_break_zjjk",
+  "show_employee_id",
+  "show_department",
+  "section_break_dyrk",
+  "org_chart_html"
+ ],
+ "fields": [
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company"
+  },
+  {
+   "fieldname": "column_break_dsna",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "employee",
+   "fieldtype": "Link",
+   "label": "Employee",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "section_break_dyrk",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "org_chart_html",
+   "fieldtype": "HTML"
+  },
+  {
+   "fieldname": "column_break_zjjk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "show_employee_id",
+   "fieldtype": "Check",
+   "label": "Show Employee ID"
+  },
+  {
+   "default": "0",
+   "fieldname": "show_department",
+   "fieldtype": "Check",
+   "label": "Show Department"
+  }
+ ],
+ "grid_page_length": 50,
+ "hide_toolbar": 1,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2025-11-04 14:33:15.398201",
+ "modified_by": "Administrator",
+ "module": "Pico Org Chart",
+ "name": "Organization Chart Pro",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

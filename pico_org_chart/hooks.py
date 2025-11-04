@@ -4,6 +4,11 @@ app_publisher = "Ziad Mansor"
 app_description = "To view the company\'s organizational structure"
 app_email = "ziadalswary2021@gmail.com"
 app_license = "mit"
+# =====================================
+# include js in page
+page_js = {"company-organization-chart" : "public/js/apextree.min.js"}
+
+
 
 # Apps
 # ------------------

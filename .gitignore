@@ -5,3 +5,6 @@
 tags
 node_modules
 __pycache__
+dist/
+pico_org_chart/public/dist
+yarn.lock
